@@ -1,4 +1,3 @@
-const API_URL = '/api';
 const FEATURED_COUNT = 3; // сколько карточек показываем на главной
 
 const productsList = document.getElementById('productsList');
@@ -37,8 +36,8 @@ function createProductCard(product) {
 
     // Добавляем товар в корзину и на секунду показываем подтверждение на кнопке
     button.addEventListener('click', () => {
-        addToCart(product); // Добавление в корзину       
-            button.textContent = 'В корзине';
+        addToCart(product); // Добавление в корзину
+        button.textContent = 'В корзине';
     });
 
     body.append(title, price, button);
@@ -99,19 +98,6 @@ function render() {
 
 function scrollToProducts() {
     document.getElementById('features').scrollIntoView({ behavior: 'smooth', block: 'start' });
-}
-
-async function loadProducts() {
-    try {
-        const response = await fetch(`${API_URL}/products`);
-        if (!response.ok) throw new Error('Ошибка загрузки товаров');
-
-        allProducts = await response.json();
-        render();
-    } catch (error) {
-        console.error('Ошибка:', error);
-        productsList.textContent = 'Не удалось загрузить товары. Проверьте, что сервер запущен.';
-    }
 }
 
 // Кнопка «Весь каталог» / «Показать популярные»
@@ -189,3 +175,5 @@ async function loadProducts() {
         productsList.textContent = 'Не удалось загрузить товары.';
     }
 }
+
+loadProducts();
