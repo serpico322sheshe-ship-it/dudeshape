@@ -1,7 +1,3 @@
--- Схема базы данных dudeshape (PostgreSQL).
--- Запускается командой: npm run init-db
--- БЕЗОПАСНО для повторного запуска: данные не удаляются.
--- Если осталась старая колонка category (это комнаты), переименовываем её в room
 DO $$
 BEGIN
     IF EXISTS (
@@ -11,21 +7,17 @@ BEGIN
         ALTER TABLE products RENAME COLUMN category TO room;
     END IF;
 END $$;
-
 -- Колонки для вкладок и для блока "популярные"
 ALTER TABLE products ADD COLUMN IF NOT EXISTS room           VARCHAR(50); -- Shop By Room
 ALTER TABLE products ADD COLUMN IF NOT EXISTS furniture_type VARCHAR(50); -- Shop By Category
 ALTER TABLE products ADD COLUMN IF NOT EXISTS style          VARCHAR(50); -- Shop By Style
 ALTER TABLE products ADD COLUMN IF NOT EXISTS is_featured    BOOLEAN NOT NULL DEFAULT FALSE;
-
 -- Подписчики: email уникален, повторно один и тот же адрес не запишется
 CREATE TABLE IF NOT EXISTS subscribers (
     id         SERIAL PRIMARY KEY,
     email      VARCHAR(255) NOT NULL UNIQUE,
     created_at TIMESTAMP    NOT NULL DEFAULT NOW()
 );
-
--- Заказы: состав заказа хранится одним JSON-полем
 CREATE TABLE IF NOT EXISTS orders (
     id            SERIAL PRIMARY KEY,
     customer_name VARCHAR(100)  NOT NULL,
@@ -34,8 +26,6 @@ CREATE TABLE IF NOT EXISTS orders (
     items         JSONB         NOT NULL,
     created_at    TIMESTAMP     NOT NULL DEFAULT NOW()
 );
-
--- Товары: у существующих (по названию) заполняем новые поля, недостающие добавляем
 WITH v(name, price, image, room, furniture_type, style, is_featured) AS (VALUES
     ('Белое кресло Nordic',      12990, 'images/furniture-1.jpg', 'Living room', 'Chairs',  'Scandinavian', TRUE),
     ('Диван Green Cloud',        45990, 'images/furniture-2.jpg', 'Living room', 'Sofas',   'Modern',       TRUE),

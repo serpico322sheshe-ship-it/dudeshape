@@ -11,30 +11,40 @@
 </head>
 <body>
     <header>
-        <div class="container">
-            <a href="#home" class="header__logo">DudeShape</a>    
-            <div class="header__actions">
-                <form class="search" action="#" method="get">
-                    <input type="text" name="search" placeholder="Поиск" >
-                    <button type="submit">🔍</button>
-                </form>
-                <button type="button" class="burger">
-                    <span></span>
-                    <span></span>
-                    <span></span>
-                </button>
-            </div>
-            <nav>
-                <ul>
-                    <li><a href="#home">Главная</a></li>
-                    <li><a href="#about">О нас</a></li>
-                    <li><a href="#catalog">Каталог</a></li>
-                    <li><button type="button" class="cart-button" id="cartButton">
-                        🛒 <span id="cartCount">0</span> Корзина
-                    </button></li>
-                </ul>
-            </nav>
+    <div class="container">
+        <a href="#home" class="header__logo">DudeShape</a>
+
+        <div class="header__right">
+            <form class="search" action="#" method="get">
+                <input type="text" name="search" placeholder="Поиск">
+                <button type="submit" aria-label="Найти">🔍</button>
+            </form>
+
+            <button type="button" class="burger" id="burgerButton" aria-label="Открыть меню">
+                <span></span>
+                <span></span>
+                <span></span>
+            </button>
         </div>
+    </div>
+
+    <div class="nav-overlay" id="navOverlay"></div>
+    <nav class="side-nav" id="sideNav" aria-label="Боковое меню">
+        <div class="side-nav__header">
+            <span>Меню</span>
+            <button type="button" class="side-nav__close" id="closeNavButton" aria-label="Закрыть меню">✕</button>
+        </div>
+        <ul>
+            <li><a href="#home">Главная</a></li>
+            <li><a href="#about">О нас</a></li>
+            <li><a href="#catalog">Каталог</a></li>
+            <li>
+                <button type="button" class="side-nav__cart" id="cartButton">
+                    🛒 Корзина (<span id="cartCount">0</span>)
+                </button>
+            </li>
+        </ul>
+    </nav>
     </header>
     <main>
         <section class="hero" id="home">
@@ -267,10 +277,10 @@
                 </div>
                 <div class="footer__column">
                     <h3>Подписка</h3>
-                    <p>SПодпишитесь, чтобы первыми узнавать наши новости</p>
+                    <p>Подпишитесь, чтобы первыми узнавать наши новости</p>
                     <form method="post" action="">
                         <input type="email" name="userMail" placeholder="✉️Введите почту"/>
-                        <button type="submit">Подписаться</button>
+                        <button type="submit">↪</button>
                     </form>
                 </div>
             </div>

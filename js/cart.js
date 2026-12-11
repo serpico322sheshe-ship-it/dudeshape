@@ -12,10 +12,7 @@
     const cartTotal = document.getElementById('cartTotal');
     const checkoutForm = document.getElementById('checkoutForm');
     const cartMessage = document.getElementById('cartMessage');
-
     let cart = loadCart();
-
-    // Читаем корзину из памяти браузера (если там пусто или ошибка, начинаем с пустой)
     function loadCart() {
         try {
             return JSON.parse(localStorage.getItem(STORAGE_KEY)) || [];
@@ -32,7 +29,6 @@
         return Number(value).toLocaleString('ru-RU') + ' ₽';
     }
 
-    // Добавить товар: если он уже есть, увеличиваем количество, иначе добавляем новую строку
     function addToCart(product) {
         const item = cart.find(i => i.id === product.id);
 
@@ -52,7 +48,6 @@
         render();
     }
 
-    // Изменить количество; если стало 0 или меньше, удаляем товар из корзины
     function changeQuantity(id, delta) {
         const item = cart.find(i => i.id === id);
         if (!item) return;
@@ -75,7 +70,6 @@
         return button;
     }
 
-    // Строка одного товара в корзине
     function createCartRow(item) {
         const row = document.createElement('div');
         row.className = 'cart-item';
@@ -97,7 +91,7 @@
             makeButton('−', () => changeQuantity(item.id, -1)),
             quantity,
             makeButton('+', () => changeQuantity(item.id, 1)),
-            makeButton('✕', () => changeQuantity(item.id, -item.quantity)) // удалить целиком
+            makeButton('✕', () => changeQuantity(item.id, -item.quantity))
         );
 
         const price = document.createElement('span');
@@ -108,7 +102,6 @@
         return row;
     }
 
-    // Перерисовать корзину: список, итоговая сумма и счётчик на иконке
     function render() {
         cartItems.innerHTML = '';
 
@@ -129,6 +122,7 @@
     }
 
     function openCart() {
+        window.closeSideNav?.();
         cartPanel.classList.add('open');
         cartOverlay.classList.add('open');
     }
@@ -145,7 +139,6 @@
         if (event.key === 'Escape') closeCart();
     });
 
-    // Оформление заказа: отправляем имя, телефон и состав (только id и количество)
     checkoutForm.addEventListener('submit', async event => {
         event.preventDefault();
 
@@ -184,7 +177,6 @@
         }
     });
 
-    // Делаем addToCart доступной для products.js (там кнопки Buy Now)
     window.addToCart = addToCart;
 
     render();

@@ -11,26 +11,40 @@
             featuresSection.scrollIntoView({ behavior: 'smooth' });
         });
     }
+    // Боковое меню с правого края
+(function () {
+    const burgerButton = document.getElementById('burgerButton');
+    const sideNav = document.getElementById('sideNav');
+    const navOverlay = document.getElementById('navOverlay');
+    const closeNavButton = document.getElementById('closeNavButton');
 
-    // ---------- 2. Бургер-меню: показывает и прячет навигацию на телефоне ----------
-    const burger = document.querySelector('.burger');
-    const nav = document.querySelector('header nav');
+    if (!burgerButton || !sideNav || !navOverlay || !closeNavButton) return;
 
-    if (burger && nav) {
-        burger.addEventListener('click', () => {
-            nav.classList.toggle('open');
-            const isOpen = nav.classList.contains('open');
-            burger.setAttribute('aria-expanded', isOpen);
-        });
-
-        // после выбора пункта меню закрываем его
-        nav.addEventListener('click', event => {
-            if (event.target.closest('a')) {
-                nav.classList.remove('open');
-                burger.setAttribute('aria-expanded', 'false');
-            }
-        });
+    function openSideNav() {
+        sideNav.classList.add('open');
+        navOverlay.classList.add('open');
     }
+
+    function closeSideNav() {
+        sideNav.classList.remove('open');
+        navOverlay.classList.remove('open');
+    }
+
+    burgerButton.addEventListener('click', openSideNav);
+    closeNavButton.addEventListener('click', closeSideNav);
+    navOverlay.addEventListener('click', closeSideNav);
+
+    sideNav.querySelectorAll('a').forEach(link => {
+        link.addEventListener('click', closeSideNav);
+    });
+
+    document.addEventListener('keydown', event => {
+        if (event.key === 'Escape') closeSideNav();
+    });
+
+    // Позволяет корзине закрывать боковое меню при своём открытии
+    window.closeSideNav = closeSideNav;
+})();
 
     // ---------- 3. Подписка: обе формы Register (в блоке Subscribe и в футере) ----------
     const subscribeForms = document.querySelectorAll('.subscribe__form, .footer__column form');
