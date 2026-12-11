@@ -1,0 +1,1015 @@
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+body {
+    background-color: #FCFBFF;
+    color: #383738;
+    font-family: "DM Sans", Arial, sans-serif;
+}
+h1, h2, h3 {
+     font-family: "Montserrat", Arial, sans-serif; 
+}
+img {
+    display: block;
+    max-width: 100%;
+    object-fit: cover;
+}
+button {
+    font-family: inherit;
+    cursor: pointer;
+}
+/* Общий контейнер */
+.container {
+    width: 100%;
+    max-width: 1320px;
+    margin: 0 auto;
+    padding: 0 60px;
+}
+/* Общие кнопки */
+.hero__content button,
+.product-card button,
+.subscribe__form button,
+.footer__column form button {
+    border: none;
+    background-color: #244D4D;
+    color: #FFFFFF;
+}
+.hero__content button {
+    width: fit-content;
+    padding: 12px 25px;
+    background-color: #FFFFFF;
+    color: #244D4D;
+}
+/* ШАПКА САЙТА */
+header .container {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding-top: 20px;
+    padding-bottom: 20px;
+}
+.header__logo {
+    font-size: 24px;
+    font-weight: 700;
+    color: #244D4D;
+    text-decoration: none;
+}
+header nav ul {
+    display: flex;
+    list-style: none;
+    gap: 50px;
+}
+header nav a {
+    text-decoration: none;
+    color: #242424;
+    font-size: 14px;
+}
+header nav a:hover {
+    color: #244D4D;
+}
+.header__actions,
+.search {
+    display: flex;
+    align-items: center;
+}
+.header__actions {
+    gap: 20px;
+}
+.search input {
+    width: 120px;
+    padding: 8px;
+    border: 1px solid #DDDDDD;
+}
+.search button,
+.burger {
+    border: none;
+    background: none;
+    padding: 8px;
+}
+.burger {
+    display: flex;
+    flex-direction: column;
+    gap: 4px;
+    padding: 0;
+}
+.burger span {
+    width: 18px;
+    height: 2px;
+    background-color: #242424;
+}
+/* ГЛАВНЫЙ ЭКРАН */
+.hero .container {
+    display: flex;
+    min-height: 400px;
+}
+.hero__image {
+    width: 35%;
+}
+.hero__image img {
+    width: 100%;
+    height: 100%;
+}
+.hero__content {
+    width: 65%;
+    background-color: #244D4D;
+    color: #FFFFFF;
+    padding: 70px 60px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    gap: 20px;
+}
+.hero__content h1 {
+    font-size: 42px;
+    line-height: 1.2;
+}
+.hero__content p {
+    font-size: 15px;
+    line-height: 1.6;
+    margin-bottom: 5px;
+}
+/* КОМПАНИИ-ПАРТНЕРЫ */
+.companies {
+    padding: 70px 0;
+    text-align: center;
+}
+.companies h2 {
+    font-size: 24px;
+    margin-bottom: 35px;
+}
+.companies__list ul {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    list-style: none;
+    gap: 30px;
+    font-size: 22px;
+    font-weight: 700;
+}
+.companies__list img {
+    height: 35px;
+    width: auto;
+    object-fit: contain;
+}
+/* БЛОК О КОМПАНИИ */
+.about-us,
+.review {
+    padding: 80px 0;
+}
+.review {
+    padding-top: 70px;
+    padding-bottom: 70px;
+}
+.about-us .container,
+.review .container {
+    display: flex;
+    align-items: center;
+    gap: 60px;
+}
+.about-us__image,
+.about-us__content,
+.review__image,
+.review__content {
+    width: 50%;
+}
+.about-us__image img {
+    width: 100%;
+    height: 420px;
+}
+.review__image img {
+    width: 100%;
+    height: 400px;
+}
+.about-us__content h2 {
+    font-size: 32px;
+    margin-bottom: 20px;
+}
+.about-us__content > p {
+    font-size: 15px;
+    line-height: 1.7;
+    margin-bottom: 30px;
+}
+.about-us__advantages {
+    display: flex;
+    flex-direction: column;
+    gap: 25px;
+    
+}
+.about-us__advantages > div {
+    display: flex;
+    align-items: center;
+    gap: 15px;
+}
+.about-us__advantages img {
+    width: 36px;
+    height: 36px;
+    flex-shrink: 0;
+    object-fit: contain;
+}
+.about-us__advantages h3 {
+    font-size: 18px;
+    margin-bottom: 8px;
+}
+.about-us__advantages p {
+    font-size: 13px;
+    line-height: 1.5;
+}
+/* ПОПУЛЯРНЫЕ ТОВАРЫ */
+.popular,
+.all-furniture {
+    padding: 90px 0;
+}
+.popular__intro {
+    margin-bottom: 55px;
+}
+.popular__intro h2,
+.all-furniture h2 {
+    font-size: 32px;
+    margin-bottom: 25px;
+}
+.popular__intro p {
+    font-size: 15px;
+    line-height: 1.8;
+    max-width: 700px;
+}
+.popular__list {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 30px;
+}
+.popular__toolbar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 15px;
+    margin-bottom: 30px;
+}
+.popular__toggle {
+    padding: 12px 25px;
+    border: 1px solid #244D4D;
+    background-color: #FFFFFF;
+    color: #244D4D;
+    font-size: 15px;
+}
+.popular__toggle:hover {
+    background-color: #244D4D;
+    color: #FFFFFF;
+}
+.product-card {
+    background-color: #FFFFFF;
+    box-shadow: 0 3px 15px rgba(0, 0, 0, 0.08);
+    display: flex;
+    flex-direction: column;
+}
+.product-card img {
+    width: 100%;
+    height: 230px;
+}
+.product-card__body {
+    flex: 1;
+    padding: 20px;
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: 12px;
+}
+.product-card h3 {
+    width: 100%;
+    font-size: 18px;
+    line-height: 1.3;
+}
+.product-card span {
+    font-size: 17px;
+    font-weight: 700;
+    color: #244D4D;
+}
+.product-card button {
+    padding: 10px 18px;
+    margin-left: auto;
+}
+/* КАТАЛОГ МЕБЕЛИ */
+.all-furniture {
+    text-align: center;
+}
+.all-furniture h2 {
+    margin-bottom: 35px;
+}
+.all-furniture__tabs {
+    display: flex;
+    justify-content: center;
+    gap: 40px;
+    margin-bottom: 45px;
+}
+.all-furniture__tabs button {
+    background: none;
+    border: none;
+    font-size: 16px;
+    padding: 10px;
+}
+.all-furniture__tabs button:hover {
+    color: #244D4D;
+}
+.all-furniture__content {
+    display: flex;
+    align-items: stretch;
+    gap: 50px;
+    text-align: left;
+}
+.all-furniture__img {
+    width: 55%;
+    display: flex;
+}
+.all-furniture__img img {
+    width: 100%;
+    height: 400px;
+}
+.all-furniture__categories {
+    width: 45%;
+    display: flex;
+    flex-wrap: wrap;
+    align-content: flex-start;
+    gap: 20px;
+}
+.all-furniture__categories button {
+    flex: 0 0 calc(50% - 10px);
+    min-width: 0;
+    padding: 24px 15px;
+    background-color: #FFFFFF;
+    border: 1px solid #E2E5E9;
+    color: #7A7A7A;
+    font-size: 15px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    gap: 10px;
+}
+.all-furniture__categories button img {
+    width: 40px;
+    height: 40px;
+    object-fit: contain;
+}
+
+.all-furniture__categories button.active,
+.all-furniture__categories button:hover {
+    background-color: #244D4D;
+    border-color: #244D4D;
+    color: #FFFFFF;
+}
+/* ОТЗЫВ */
+.review__content h2 {
+    font-size: 30px;
+    line-height: 1.3;
+    margin-bottom: 20px;
+}
+.review__content p {
+    font-size: 14px;
+    line-height: 1.7;
+    margin-bottom: 25px;
+}
+.review__content > div {
+    display: flex;
+    align-items: center;
+    gap: 15px;
+}
+.review__content > div img {
+    width: 55px;
+    height: 55px;
+    border-radius: 50%;
+}
+.review__content > div div {
+    display: flex;
+    flex-direction: column;
+    gap: 7px;
+}
+/* ВИКТОРИНА */
+.interactive {
+    padding: 80px 0;
+}
+
+.interactive h2 {
+    font-size: 32px;
+    margin-bottom: 35px;
+    text-align: center;
+}
+
+.quiz {
+    max-width: 700px;
+    margin: 0 auto;
+    padding: 35px;
+    background-color: #FFFFFF;
+    box-shadow: 0 3px 15px rgba(0, 0, 0, 0.08);
+}
+
+.quiz h3 {
+    font-size: 20px;
+    margin-bottom: 20px;
+    color: #244D4D;
+}
+
+.quiz__question {
+    font-size: 16px;
+    font-weight: 500;
+    line-height: 1.5;
+    margin-bottom: 20px;
+}
+
+.quiz__answers {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+
+.quiz__answers button {
+    padding: 12px 15px;
+    text-align: left;
+    font-size: 15px;
+    background-color: #FFFFFF;
+    border: 1px solid #E2E5E9;
+    color: #383738;
+}
+
+.quiz__answers button:not(:disabled):hover {
+    background-color: #244D4D;
+    border-color: #244D4D;
+    color: #FFFFFF;
+}
+
+.quiz__progress {
+    font-size: 13px;
+    color: #7A7A7A;
+    margin: 0 0 10px;
+}
+
+.quiz__answers button.correct {
+    background-color: #DDEFE3;
+    border-color: #3C8D5A;
+    color: #1F5C37;
+}
+.quiz__answers button.wrong {
+    background-color: #F8DEDE;
+    border-color: #C0392B;
+    color: #8E2A20;
+}
+
+.quiz__next {
+    margin-top: 20px;
+    padding: 12px 25px;
+    border: none;
+    background-color: #244D4D;
+    color: #FFFFFF;
+}
+
+.quiz__next[hidden] {
+    display: none;
+}
+/* ПОДПИСКА */
+.subscribe {
+    background-color: #F4F6F6;
+    padding: 70px 0;
+    text-align: center;
+}
+.subscribe h2 {
+    font-size: 32px;
+    line-height: 1.4;
+    margin-bottom: 20px;
+}
+.subscribe p {
+    font-size: 14px;
+    line-height: 1.6;
+    margin-bottom: 25px;
+}
+.subscribe__form {
+    display: flex;
+    margin: 0 auto;
+    max-width: 450px;
+    background-color: #FFFFFF;
+    padding: 8px;
+}
+.subscribe__form input {
+    flex: 1;
+    padding: 12px;
+    border: none;
+    outline: none;
+}
+.subscribe__form button {
+    padding: 12px 25px;
+}
+/* ПОДВАЛ САЙТА */
+.footer {
+    background-color: #244D4D;
+    color: #FFFFFF;
+    padding: 60px 0;
+}
+.footer__columns {
+    display: flex;
+    justify-content: space-between;
+    gap: 35px;
+    padding-bottom: 40px;
+}
+.footer__column {
+    width: 25%;
+}
+.footer__column h3 {
+    font-size: 20px;
+    margin-bottom: 20px;
+}
+.footer__column h4 {
+    font-size: 16px;
+    margin-bottom: 15px;
+}
+.footer__column p {
+    font-size: 14px;
+    line-height: 1.7;
+    margin-bottom: 20px;
+}
+.footer__column ul {
+    list-style: none;
+}
+.footer__column li {
+    margin-bottom: 15px;
+}
+.footer__column a {
+    color: #FFFFFF;
+    text-decoration: none;
+    font-size: 14px;
+}
+.footer__column a:hover {
+    text-decoration: underline;
+}
+.footer__social {
+    display: flex;
+    align-items: center;
+    gap: 5px;
+}
+.footer__social a {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 42px;
+    height: 42px;
+    transition: transform 0.3s ease, opacity 0.3s ease;
+}
+.footer__social img {
+    width: 42px;
+    height: 42px;
+    object-fit: contain;
+    display: block;
+}
+.footer__social a:hover {
+    transform: translateY(-4px) scale(1.1);
+    opacity: 0.8;
+    text-decoration: none;
+}
+.footer__column form {
+    display: flex;
+    background-color: #FFFFFF;
+    padding: 5px;
+}
+.footer__column input {
+    width: 85%;
+    padding: 10px;
+    border: none;
+    outline: none;
+}
+.footer__column form button {
+    padding: 10px 12px;
+    font-size: 13px;
+}
+.footer__bottom {
+    border-top: 1px solid #FFFFFF;
+    padding-top: 20px;
+    text-align: center;
+    font-size: 13px;
+}
+
+/* ДОПОЛНИТЕЛЬНЫЕ СТИЛИ */
+/* ВСПОМОГАТЕЛЬНЫЕ КЛАССЫ */
+.is-hidden {
+    display: none !important;
+}
+.category-icon {
+    font-size: 32px;
+    line-height: 40px;
+}
+.all-furniture__tabs button.active {
+    color: #244D4D;
+    border-bottom: 2px solid #244D4D;
+}
+
+/* СООБЩЕНИЯ ФОРМ */
+.form-message {
+    margin-top: 10px;
+    font-size: 14px;
+}
+.form-message--error {
+    color: #C0392B;
+}
+.footer .form-message--error {
+    color: #FFB4A9;
+}
+
+/* КНОПКА КОРЗИНЫ В ШАПКЕ */
+.cart-button {
+    display: flex;
+    align-items: center;
+    gap: 6px;
+    border: none;
+    background: none;
+    font-size: 18px;
+    padding: 8px;
+}
+.cart-button span {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    min-width: 20px;
+    height: 20px;
+    border-radius: 50%;
+    background-color: #244D4D;
+    color: #FFFFFF;
+    font-size: 13px;
+    font-weight: 700;
+}
+
+/* ВЫЕЗЖАЮЩАЯ КОРЗИНА */
+.cart-overlay {
+    display: none;
+    position: fixed;
+    inset: 0;
+    background-color: rgba(0, 0, 0, 0.4);
+    z-index: 100;
+}
+.cart-overlay.open {
+    display: block;
+}
+.cart {
+    position: fixed;
+    top: 0;
+    right: 0;
+    width: 380px;
+    max-width: 100%;
+    height: 100%;
+    background-color: #FFFFFF;
+    z-index: 101;
+    display: flex;
+    flex-direction: column;
+    transform: translateX(100%);      /* спрятана за правым краем экрана */
+    transition: transform 0.3s ease;
+    box-shadow: -3px 0 15px rgba(0, 0, 0, 0.15);
+}
+.cart.open {
+    transform: translateX(0);         /* выезжает на экран */
+}
+.cart__header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 20px;
+    border-bottom: 1px solid #E2E5E9;
+}
+.cart__close {
+    border: none;
+    background: none;
+    font-size: 20px;
+}
+.cart__items {
+    flex: 1;
+    overflow-y: auto;
+    padding: 20px;
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+}
+.cart__empty {
+    color: #7A7A7A;
+}
+.cart-item {
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+    padding-bottom: 15px;
+    border-bottom: 1px solid #E2E5E9;
+}
+.cart-item__name {
+    font-weight: 700;
+}
+.cart-item__row {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+.cart-item__controls {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+.cart-item__controls button {
+    width: 28px;
+    height: 28px;
+    border: 1px solid #E2E5E9;
+    background-color: #FFFFFF;
+}
+.cart__footer {
+    padding: 20px;
+    border-top: 1px solid #E2E5E9;
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+}
+.cart__total {
+    font-size: 18px;
+    font-weight: 700;
+}
+.cart__footer form {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+.cart__footer input {
+    padding: 10px;
+    border: 1px solid #DDDDDD;
+}
+.cart__footer form button {
+    padding: 12px;
+    border: none;
+    background-color: #244D4D;
+    color: #FFFFFF;
+}
+.cart__message {
+    font-size: 14px;
+    color: #244D4D;
+}
+
+/* АДАПТАЦИЯ ДЛЯ ПЛАНШЕТОВ */
+@media (max-width: 1024px) {
+    .container {
+        padding: 0 30px;
+    }
+    header .container {
+        padding-top: 20px;
+        padding-bottom: 20px;
+    }
+    header nav ul {
+        gap: 20px;
+    }
+    .hero__content {
+        padding: 40px 30px;
+    }
+    .hero__content h1 {
+        font-size: 32px;
+    }
+    .about-us,
+    .review,
+    .popular,
+    .all-furniture {
+        padding: 60px 0;
+    }
+    .about-us .container,
+    .review .container {
+        gap: 30px;
+    }
+    .interactive {
+        padding: 60px 0;
+    }
+    .popular__list {
+        grid-template-columns: repeat(2, 1fr);
+        gap: 20px;
+    }
+    .all-furniture__content {
+        flex-direction: column;
+        gap: 30px;
+    }
+    .all-furniture__img,
+    .all-furniture__categories {
+        width: 100%;
+    }
+
+    .all-furniture__img img {
+        height: 350px;
+    }
+    .footer {
+        padding: 50px 0;
+    }
+    .footer__columns {
+        gap: 20px;
+    }
+}
+/* АДАПТАЦИЯ ДЛЯ СМАРТФОНОВ */
+@media (max-width: 767px) {
+    body {
+        overflow-x: hidden;
+    }
+    .container {
+        padding: 0 20px;
+    }
+    header .container {
+        padding-top: 15px;
+        padding-bottom: 15px;
+        flex-wrap: wrap;
+        gap: 15px;
+    }
+    header nav {
+        display: none;
+    }
+    .header__logo {
+        font-size: 22px;
+    }
+    .header__actions {
+        gap: 10px;
+    }
+    .search input {
+        width: 100px;
+    }
+    .hero .container {
+        flex-direction: column;
+    }
+    .hero__image,
+    .hero__content,
+    .about-us__image,
+    .about-us__content,
+    .review__image,
+    .review__content,
+    .all-furniture__img,
+    .all-furniture__categories,
+    .footer__column {
+        width: 100%;
+    }
+    .hero__image img,
+    .review__image img,
+    .all-furniture__img img {
+        height: 280px;
+    }
+    .hero__content {
+        padding: 35px 25px;
+    }
+    .hero__content h1 {
+        font-size: 30px;
+    }
+    .interactive {
+        padding: 45px 0;
+    }
+    .quiz {
+        padding: 25px 20px;
+    }
+
+    .interactive h2 {
+        font-size: 26px;
+    }
+    .companies,
+    .about-us,
+    .popular,
+    .all-furniture,
+    .review,
+    .subscribe,
+    .footer {
+        padding: 45px 0;
+    }
+    .companies__list ul {
+        flex-wrap: wrap;
+        justify-content: center;
+        gap: 20px;
+        font-size: 18px;
+    }
+    .about-us .container,
+    .review .container,
+    .all-furniture__content,
+    .footer__columns {
+        flex-direction: column;
+        gap: 25px;
+    }
+    .about-us .container {
+        gap: 30px;
+    }
+    .about-us__image img {
+        height: 300px;
+    }
+    .about-us__content h2,
+    .popular__intro h2,
+    .all-furniture h2 {
+        font-size: 28px;
+    }
+    .popular__list {
+        grid-template-columns: 1fr;
+        gap: 25px;
+    }
+    .product-card img {
+        height: 250px;
+    }
+    .all-furniture__tabs {
+        flex-wrap: wrap;
+        gap: 10px;
+    }
+    .review__content h2,
+    .subscribe h2 {
+        font-size: 26px;
+    }
+    .review__content br,
+    .subscribe br {
+        display: none;
+    }
+    .subscribe__form {
+        width: 100%;
+    }
+    .subscribe__form button {
+        padding: 12px 15px;
+    }
+    .footer__columns {
+        gap: 35px;
+    }
+
+    .all-furniture__categories {
+        gap: 12px;
+    }
+
+    .all-furniture__categories button {
+        flex-basis: calc(50% - 6px);
+        padding: 18px 8px;
+        font-size: 13px;
+    }
+
+    .all-furniture__categories button img {
+        width: 32px;
+        height: 32px;
+    }
+
+    .all-furniture__img img {
+        height: 250px;
+    }
+}
+
+/* БУРГЕР-МЕНЮ НА СМАРТФОНАХ */
+@media (max-width: 767px) {
+    header nav.open {
+        display: block;
+        width: 100%;
+    }
+    header nav.open ul {
+        flex-direction: column;
+        gap: 15px;
+    }
+}
+/* БУРГЕР-МЕНЮ */
+.burger {
+    display: none;
+    flex-direction: column;
+    gap: 5px;
+    padding: 5px;
+    border: none;
+    background: none;
+}
+
+.burger span {
+    width: 23px;
+    height: 2px;
+    background-color: #244D4D;
+}
+
+/* АДАПТАЦИЯ ШАПКИ */
+@media (max-width: 1100px) {
+    header .container {
+        flex-wrap: wrap;
+        gap: 15px;
+    }
+
+    .header__actions {
+        margin-left: auto;
+    }
+
+    .burger {
+        display: flex;
+    }
+
+    header nav {
+        display: none;
+        width: 100%;
+        order: 3;
+    }
+
+    header nav.open {
+        display: block;
+    }
+
+    header nav ul {
+        flex-direction: column;
+        gap: 0;
+    }
+
+    header nav li {
+        border-top: 1px solid #E2E5E9;
+        list-style: none;
+    }
+
+    header nav a {
+        display: block;
+        padding: 14px 5px;
+    }
+
+    .cart-button {
+        padding: 14px 5px;
+        font-size: 15px;
+    }
+}

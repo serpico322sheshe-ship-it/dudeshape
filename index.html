@@ -1,0 +1,306 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>DudeShape - Modern Furniture</title>
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500&family=Montserrat:wght@600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+    <header>
+        <div class="container">
+            <a href="#home" class="header__logo">DudeShape</a>    
+            <div class="header__actions">
+                <form class="search" action="#" method="get">
+                    <input type="text" name="search" placeholder="Поиск" >
+                    <button type="submit">🔍</button>
+                </form>
+                <button type="button" class="burger">
+                    <span></span>
+                    <span></span>
+                    <span></span>
+                </button>
+            </div>
+            <nav>
+                <ul>
+                    <li><a href="#home">Главная</a></li>
+                    <li><a href="#about">О нас</a></li>
+                    <li><a href="#catalog">Каталог</a></li>
+                    <li><button type="button" class="cart-button" id="cartButton">
+                        🛒 <span id="cartCount">0</span> Корзина
+                    </button></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+    <main>
+        <section class="hero" id="home">
+            <div class="container">
+                <div class="hero__image">
+                    <img src="images/chair-main.jpg" alt="Белое кресло"/>
+                </div>
+                <div class="hero__content">
+                    <h1>Помогаем создавать современные интерьеры</h1>
+                    <p>Мы поможем вам создать элегантный и уютный интерьер с помощью стильной мебели и профессиональных дизайнерских решений</p>
+                    <button type="button">Смотреть коллекцию</button>
+                </div>
+            </div>
+        </section>
+        <section class="companies">
+            <div class="container">
+                <div>
+                    <h2>Нам доверяют более 20 000 компаний</h2>
+                </div>
+                <div class="companies__list">
+                    <ul class="cards">
+                        <li><img src="images/mastercard.png"/></li>
+                        <li><img src="images/airbnb (1).png"/></li>
+                        <li><img src="images/uber.png"/></li>
+                        <li><img src="images/paypal.png"/></li>
+                        <li><img src="images/visa.png"/></li>
+                        <li><img src="images/stripe.png"/></li>
+                    </ul>
+                </div>
+            </div>
+        </section>
+        <section class="about-us" id="about">
+            <div class="container">
+                <div class="about-us__image">
+                    <img src="images/about-room.jpg" alt="Зеленый диван"/>
+                </div>
+                <div class="about-us__content">
+                    <h2>О нас</h2>
+                    <p>Мы используем только качественные материалы и тщательно подбираем мебель, чтобы каждый клиент мог создать уютный и стильный интерьер</p>
+                    <div class="about-us__advantages">
+                        <div>
+                            <img src="images/shield.png" alt="shield"/>
+                            <div>
+                                <h3>Наши преимущества</h3>
+                                <p>Используем надёжные материалы и уделяем внимание каждой детали</p>
+                            </div>
+                        </div>
+                        <div>
+                            <img src="images/check.png" alt="check">
+                            <div>
+                                <h3>Надёжность и безопасность</h3>
+                                <p>Заботимся о качестве нашей мебели и комфорте каждого покупателя</p>
+                            </div>
+                        </div>
+                        <div>
+                            <img src="images/free.png" alt="delivery"/>
+                            <div>
+                                <h3>Бесплатная доставка</h3>
+                                <p>Доставляем выбранную мебель бесплатно, чтобы покупки были ещё приятнее</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+        <section class="popular" id="features">
+            <div class="container">
+                <div class="popular__intro">
+                    <h2>Популярная мебель</h2>
+                    <p>Откройте для себя нашу коллекцию стильной и качественной мебели. Мы тщательно подбираем материалы и уделяем внимание каждой детали, чтобы создать комфорт и уют в вашем доме</p>
+                </div>
+                <div class="popular__toolbar">
+                    <button type="button" class="popular__toggle" id="catalogToggle">Каталог</button>
+                </div>
+                <div class="popular__list" id="productsList">
+                    <p>Загрузка</p>
+                </div>
+            </div>
+        </section>
+        <section class="all-furniture" id="catalog">
+            <div class="container">
+                <div>
+                    <h2>Вся мебель</h2>
+                    <div class="all-furniture__tabs">
+                        <button type="button" class="active" data-tab="room">По комнатам</button>
+                        <button type="button" data-tab="furniture_type">По категориям</button>
+                    </div>
+                    <div class="all-furniture__content">
+                    <div class="all-furniture__img">
+                        <img src="images/furniture-room.jpg" alt="Chairs"/>
+                    </div>
+
+    <!-- Группа 1: комнаты -->
+                    <div class="all-furniture__categories" data-group="room">
+                        <button type="button" data-field="room" data-value="Living room">
+                            <img src="images/Living-room.png" alt="Living room">
+                            <span>Гочтиная</span>
+                        </button>
+                        <button type="button" data-field="room" data-value="Kitchen">
+                            <img src="images/Kitchen.png" alt="Kitchen">
+                            <span>Кухня</span>
+                        </button>
+                        <button type="button" data-field="room" data-value="Dining room">
+                            <img src="images/Dining-room.png" alt="Dining room">
+                            <span>Обеденная зона</span>
+                        </button>
+                        <button type="button" data-field="room" data-value="Office">
+                            <img src="images/Office.png" alt="Office">
+                            <span>Офис</span>
+                        </button>
+                        <button type="button" data-field="room" data-value="Bedroom">
+                            <img src="images/Bedroom.png" alt="Bedroom">
+                            <span>Спальня</span>
+                        </button>
+                        <button type="button" data-field="room" data-value="Hallway">
+                            <img src="images/Hallway (2).png" alt="Hallway">
+                            <span>Холл</span>
+                        </button>
+                    </div>
+
+    <!-- Группа 2: тип мебели (скрыта, пока не выбрана вкладка) -->
+                    <div class="all-furniture__categories is-hidden" data-group="furniture_type">
+                        <button type="button" data-field="furniture_type" data-value="Chairs">
+                            <img src="images/Chairs.png" alt="Chairs">
+                            <span>Стулья</span>
+                        </button>
+                        <button type="button" data-field="furniture_type" data-value="Sofas">
+                            <img src="images/Living-room.png" alt="Sofas">
+                            <span>Диваны</span>
+                        </button>
+                        <button type="button" data-field="furniture_type" data-value="Tables">
+                            <img src="images/Tables.png" alt="Tables">
+                            <span>Столы</span>
+                        </button>
+                        <button type="button" data-field="furniture_type" data-value="Beds">
+                            <img src="images/Bedroom.png" alt="Beds">
+                            <span>Кровати</span>
+                        </button>
+                        <button type="button" data-field="furniture_type" data-value="Storage">
+                            <img src="images/Storage.png" alt="Storage">
+                            <span>Комоды</span>
+                        </button>
+                    </div>
+                </div>
+            </div>
+        </section>
+        <section class="review">
+            <div class="container">
+                <div class="review__image">
+                    <img src="images/customer.jpg" alt="Комод"/>
+                </div>
+                <div class="review__content">
+                    <h2>Наши покупатели — наша главная ценность</h2>
+                    <p>Мы ценим каждого покупателя и стремимся предлагать качественную мебель, которая сочетает в себе стиль, комфорт и надёжность!<br>Ваше доверие и удовлетворённость — наша главная награда.</p>
+                    <div>
+                        <img src="images/author-review.jpg" alt="Фото клиента"/>
+                        <div>
+                            <span>Артём</span>
+                            <span>⭐4.8</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+        <section class="interactive" id="interactive">
+            <div class="container">
+                <h2>Quiz</h2>
+                    <div class="quiz" id="quiz">
+                        <h3>Насколько хорошо вы разбираетесь в мебели?</h3>
+                        <p class="quiz__progress"></p>
+                        <p class="quiz__question"></p>
+                        <div class="quiz__answers"></div>
+                        <button type="button" class="quiz__next" hidden>Дальше</button>
+                    </div>
+                </div>
+            </div>
+        </section>
+        <section class="subscribe">
+            <div class="container">
+                <div>
+                    <h2>Подпишитесь, чтобы узнавать последние новости<br>о нашем магазине</h2>
+                    <p>Узнавайте первыми о новинках, специальных предложениях<br>и интересных идеях для вашего интерьера.</p>
+                    <form class="subscribe__form" method="post" action="">
+                        <input type="email" name="userMail" placeholder="✉️Введите почту"/>
+                        <button type="submit">Подписаться</button>
+                    </form>
+                </div>
+            </div>
+        </section>
+    </main>
+    <footer class="footer" id="contact">
+        <div class="container">
+            <div class="footer__columns">
+                <div class="footer__column">
+                    <h3>DudeShape</h3>
+                    <p>Мы помогаем создавать уютные интерьеры<br>с помощью качественной и стильной<br>мебели.</p>
+                    <h4>Мы в соцсетях:</h4>
+                    <div class="footer__social">
+                        <a href="#">
+                            <img src="images/Facebook.png" alt="Facebook"/>
+                        </a>
+                        <a href="#">
+                            <img src="images/Twitter.png" alt="Twitter"/>
+                        </a>
+                        <a href="#">
+                            <img src="images/Instagram.png" alt="Instagram"/>
+                        </a>
+                        <a href="#">
+                            <img src="images/YouTube.png" alt="YouTube"/>
+                        </a>
+                    </div>
+                </div>
+                <div class="footer__column">
+                    <h3>Навигация</h3>
+                    <ul>
+                        <li><a href="#features">Преимущества</a></li>
+                        <li><a href="#">Цены</a></li>
+                        <li><a href="#">Каталог</a></li>
+                        <li><a href="#">Поддержка</a></li>
+                    </ul>
+                </div>
+                <div class="footer__column">
+                    <h3>Наша компания</h3>
+                    <ul>
+                        <li><a href="#about">О нас</a></li>
+                        <li><a href="#">Блог</a></li>
+                        <li><a href="#">Новости</a></li>
+                        <li><a href="#contact">Контакты</a></li>
+                    </ul>
+                </div>
+                <div class="footer__column">
+                    <h3>Подписка</h3>
+                    <p>SПодпишитесь, чтобы первыми узнавать наши новости</p>
+                    <form method="post" action="">
+                        <input type="email" name="userMail" placeholder="✉️Введите почту"/>
+                        <button type="submit">Подписаться</button>
+                    </form>
+                </div>
+            </div>
+            <div class="footer__bottom">
+                <p>© 2026 DudeShape. Создано с заботой о вашем комфорте.</p>
+            </div>
+        </div>
+    </footer>
+    <!-- Корзина -->
+<div class="cart-overlay" id="cartOverlay"></div>
+<aside class="cart" id="cart">
+    <div class="cart__header">
+        <h3>Корзина</h3>
+        <button type="button" class="cart__close" id="cartClose">✕</button>
+    </div>
+    <div class="cart__items" id="cartItems"></div>
+    <div class="cart__footer">
+        <p class="cart__total">Итого: <span id="cartTotal">0 ₽</span></p>
+        <form id="checkoutForm">
+            <input type="text" name="name" placeholder="Ваше имя" required>
+            <input type="tel" name="phone" placeholder="Телефон" required>
+            <button type="submit">Оформить заявку</button>
+        </form>
+        <p class="cart__message" id="cartMessage"></p>
+    </div>
+</aside>
+
+<script src="js/script.js" defer></script>
+<script src="js/cart.js" defer></script>
+<script src="js/products.js" defer></script>
+<script src="js/quiz.js" defer></script>
+</body>
+</html>
