@@ -1,0 +1,146 @@
+[
+  {
+    "id": 1,
+    "name": "Современный диван",
+    "price": "45990.00",
+    "image": "images/Modern Sofa .jpg",
+    "room": "Living room",
+    "furniture_type": null,
+    "is_featured": false
+  },
+  {
+    "id": 2,
+    "name": "Кухонный стол",
+    "price": "18990.00",
+    "image": "images/furniture-2.jpg",
+    "room": "Kitchen",
+    "furniture_type": null,
+    "is_featured": true
+  },
+  {
+    "id": 3,
+    "name": "Обеденные стулья",
+    "price": "5990.00",
+    "image": "images/furniture-8-dining-set.jpg",
+    "room": "Dining room",
+    "furniture_type": null,
+    "is_featured": false
+  },
+  {
+    "id": 7,
+    "name": "Плюшевый диван",
+    "price": "52990.00",
+    "image": "images/about-room.jpg",
+    "room": "Living room",
+    "furniture_type": null,
+    "is_featured": true
+  },
+  {
+    "id": 8,
+    "name": "Гардероб",
+    "price": "45990.00",
+    "image": "images/furniture-10-wardrobe.jpg",
+    "room": "Bedroom",
+    "furniture_type": null,
+    "is_featured": false
+  },
+  {
+    "id": 9,
+    "name": "Сет Hallway",
+    "price": "32990.00",
+    "image": "images/furniture-7-hallway.jpg",
+    "room": "Hallway",
+    "furniture_type": null,
+    "is_featured": false
+  },
+  {
+    "id": 10,
+    "name": "Комод",
+    "price": "18990.00",
+    "image": "images/furniture-11-dresser.jpg",
+    "room": "Bedroom",
+    "furniture_type": null,
+    "is_featured": false
+  },
+  {
+    "id": 11,
+    "name": "Обувной шкаф",
+    "price": "12990.00",
+    "image": "images/furniture-12-shoe-cabinet.jpg",
+    "room": "Hallway",
+    "furniture_type": null,
+    "is_featured": false
+  },
+  {
+    "id": 12,
+    "name": "Книжный стеллаж",
+    "price": "15990.00",
+    "image": "images/furniture-9-bookshelf.jpg",
+    "room": "Office",
+    "furniture_type": null,
+    "is_featured": false
+  },
+  {
+    "id": 13,
+    "name": "Сет Dining",
+    "price": "28990.00",
+    "image": "images/furniture-8-dining-set.jpg",
+    "room": "Dining room",
+    "furniture_type": null,
+    "is_featured": false
+  },
+  {
+    "id": 14,
+    "name": "Кровать",
+    "price": "64990.00",
+    "image": "images/furniture-6-bedroom.jpg",
+    "room": "Bedroom",
+    "furniture_type": null,
+    "is_featured": false
+  },
+  {
+    "id": 15,
+    "name": "Офисный стол",
+    "price": "24990.00",
+    "image": "images/furniture-5-office-desk.jpg",
+    "room": "Office",
+    "furniture_type": null,
+    "is_featured": false
+  },
+  {
+    "id": 16,
+    "name": "Кухонные стулья",
+    "price": "6700.00",
+    "image": "images/furniture-1.jpg",
+    "room": "Bedroom",
+    "furniture_type": "Storage",
+    "is_featured": true
+  },
+  {
+    "id": 17,
+    "name": "Офисное кресло",
+    "price": "41500.00",
+    "image": "images/Office Chair.jpg",
+    "room": "Office",
+    "furniture_type": "Beds",
+    "is_featured": false
+  },
+  {
+    "id": 18,
+    "name": "Сборный диван",
+    "price": "19900.00",
+    "image": "images/Modular Sofa.jpg",
+    "room": "Hallway",
+    "furniture_type": "Storage",
+    "is_featured": false
+  },
+  {
+    "id": 19,
+    "name": "Кухонный стеллаж",
+    "price": "4200.00",
+    "image": "images/Kitchen Shelf.jpg",
+    "room": "Kitchen",
+    "furniture_type": "Chairs",
+    "is_featured": false
+  }
+]

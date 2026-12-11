@@ -177,4 +177,15 @@ if (searchInput) {
     }
 }
 
-loadProducts();
+async function loadProducts() {
+    try {
+        const response = await fetch('./products.json');
+        if (!response.ok) throw new Error('Ошибка загрузки товаров');
+
+        allProducts = await response.json();
+        render();
+    } catch (error) {
+        console.error('Ошибка:', error);
+        productsList.textContent = 'Не удалось загрузить товары.';
+    }
+}
