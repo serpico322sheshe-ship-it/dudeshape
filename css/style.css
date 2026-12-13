@@ -8,7 +8,9 @@ body {
     color: #383738;
     font-family: "DM Sans", Arial, sans-serif;
 }
-h1, h2, h3 {
+h1,
+h2,
+h3 {
     font-family: "Montserrat", Arial, sans-serif;
 }
 img {
@@ -16,16 +18,23 @@ img {
     max-width: 100%;
     object-fit: cover;
 }
-button {
-    font-family: inherit;
-    cursor: pointer;
-}
+button,
 input,
 textarea,
 select {
     font-family: inherit;
 }
-/* Общий контейнер */
+button {
+    cursor: pointer;
+}
+button:focus-visible,
+a:focus-visible,
+input:focus-visible,
+textarea:focus-visible,
+select:focus-visible {
+    outline: 2px solid #3C8D5A;
+    outline-offset: 3px;
+}
 .container {
     width: 100%;
     max-width: 1320px;
@@ -47,7 +56,7 @@ select {
     background-color: #FFFFFF;
     color: #244D4D;
 }
-/* ШАПКА И БОКОВОЕ МЕНЮ */
+/*ШАПКА И БОКОВОЕ МЕНЮ*/
 header {
     position: relative;
     z-index: 50;
@@ -56,6 +65,7 @@ header .container {
     display: flex;
     justify-content: space-between;
     align-items: center;
+    gap: 15px;
     padding-top: 20px;
     padding-bottom: 20px;
 }
@@ -64,6 +74,7 @@ header .container {
     font-weight: 700;
     color: #244D4D;
     text-decoration: none;
+    flex-shrink: 0;
 }
 .header__right {
     display: flex;
@@ -78,12 +89,11 @@ header .container {
     width: 140px;
     padding: 8px 10px;
     border: 1px solid #DDDDDD;
-    outline: none;
 }
 .search button {
+    padding: 8px;
     border: none;
     background: none;
-    padding: 8px;
     font-size: 16px;
 }
 .burger {
@@ -96,13 +106,14 @@ header .container {
     padding: 4px;
     border: none;
     background: none;
+    flex-shrink: 0;
 }
 .burger span {
     width: 24px;
     height: 2px;
     background-color: #244D4D;
 }
-/* Затемнение фона для бокового меню */
+/* Затемнение фона */
 .nav-overlay {
     display: none;
     position: fixed;
@@ -113,7 +124,7 @@ header .container {
 .nav-overlay.open {
     display: block;
 }
-/* Боковое меню с правого края */
+/* Боковое меню */
 .side-nav {
     position: fixed;
     top: 0;
@@ -121,6 +132,7 @@ header .container {
     width: 280px;
     max-width: 85vw;
     height: 100vh;
+    height: 100dvh;
     background-color: #FFFFFF;
     box-shadow: -3px 0 15px rgba(0, 0, 0, 0.15);
     z-index: 200;
@@ -149,9 +161,9 @@ header .container {
     color: #242424;
 }
 .side-nav ul {
-    list-style: none;
     display: flex;
     flex-direction: column;
+    list-style: none;
 }
 .side-nav li {
     border-bottom: 1px solid #F1F3F5;
@@ -175,7 +187,7 @@ header .container {
     background-color: #F4F6F6;
     color: #244D4D;
 }
-/* ГЛАВНЫЙ ЭКРАН */
+/*ГЛАВНЫЙ ЭКРАН*/
 .hero .container {
     display: flex;
     min-height: 400px;
@@ -189,9 +201,9 @@ header .container {
 }
 .hero__content {
     width: 65%;
+    padding: 70px 60px;
     background-color: #244D4D;
     color: #FFFFFF;
-    padding: 70px 60px;
     display: flex;
     flex-direction: column;
     justify-content: center;
@@ -206,7 +218,7 @@ header .container {
     line-height: 1.6;
     margin-bottom: 5px;
 }
-/* КОМПАНИИ-ПАРТНЕРЫ */
+/*КОМПАНИИ-ПАРТНЕРЫ*/
 .companies {
     padding: 70px 0;
     text-align: center;
@@ -219,17 +231,18 @@ header .container {
     display: flex;
     justify-content: space-between;
     align-items: center;
+    flex-wrap: wrap;
     list-style: none;
     gap: 30px;
     font-size: 22px;
     font-weight: 700;
 }
 .companies__list img {
-    height: 35px;
     width: auto;
+    height: 35px;
     object-fit: contain;
 }
-/* БЛОК О КОМПАНИИ И ОТЗЫВ */
+/* О КОМПАНИИ И ОТЗЫВ*/
 .about-us,
 .review {
     padding: 80px 0;
@@ -248,7 +261,9 @@ header .container {
 .about-us__content,
 .review__image,
 .review__content {
-    width: 50%;
+    width: 0;
+    flex: 1;
+    min-width: 0;
 }
 .about-us__image img {
     width: 100%;
@@ -291,7 +306,7 @@ header .container {
     font-size: 13px;
     line-height: 1.5;
 }
-/* ПОПУЛЯРНЫЕ ТОВАРЫ И КАТАЛОГ МЕБЕЛИ */
+/*ПОПУЛЯРНЫЕ ТОВАРЫ И КАТАЛОГ */
 .popular,
 .all-furniture {
     padding: 90px 0;
@@ -305,9 +320,9 @@ header .container {
     margin-bottom: 25px;
 }
 .popular__intro p {
+    max-width: 700px;
     font-size: 15px;
     line-height: 1.8;
-    max-width: 700px;
 }
 .popular__list {
     display: grid;
@@ -334,10 +349,11 @@ header .container {
     color: #FFFFFF;
 }
 .product-card {
-    background-color: #FFFFFF;
-    box-shadow: 0 3px 15px rgba(0, 0, 0, 0.08);
     display: flex;
     flex-direction: column;
+    background-color: #FFFFFF;
+    box-shadow: 0 3px 15px rgba(0, 0, 0, 0.08);
+    min-width: 0;
 }
 .product-card img {
     width: 100%;
@@ -374,20 +390,21 @@ header .container {
 .all-furniture__tabs {
     display: flex;
     justify-content: center;
+    flex-wrap: wrap;
     gap: 40px;
     margin-bottom: 45px;
 }
 .all-furniture__tabs button {
-    background: none;
-    border: none;
-    font-size: 16px;
     padding: 10px;
+    border: none;
+    background: none;
+    font-size: 16px;
 }
-.all-furniture__tabs button:hover {
+.all-furniture__tabs button:hover,
+.all-furniture__tabs button.active {
     color: #244D4D;
 }
 .all-furniture__tabs button.active {
-    color: #244D4D;
     border-bottom: 2px solid #244D4D;
 }
 .all-furniture__content {
@@ -399,6 +416,7 @@ header .container {
 .all-furniture__img {
     width: 55%;
     display: flex;
+    min-width: 0;
 }
 .all-furniture__img img {
     width: 100%;
@@ -406,6 +424,7 @@ header .container {
 }
 .all-furniture__categories {
     width: 45%;
+    min-width: 0;
     display: flex;
     flex-wrap: wrap;
     align-content: flex-start;
@@ -440,7 +459,7 @@ header .container {
     font-size: 32px;
     line-height: 40px;
 }
-/* ОТЗЫВ */
+/* БЛОК ОТЗЫВА */
 .review__content h2 {
     font-size: 30px;
     line-height: 1.3;
@@ -466,13 +485,13 @@ header .container {
     flex-direction: column;
     gap: 7px;
 }
-/* ВИКТОРИНА */
+/*ВИКТОРИНА*/
 .interactive {
     padding: 80px 0;
 }
 .interactive h2 {
-    font-size: 32px;
     margin-bottom: 35px;
+    font-size: 32px;
     text-align: center;
 }
 .quiz {
@@ -483,15 +502,15 @@ header .container {
     box-shadow: 0 3px 15px rgba(0, 0, 0, 0.08);
 }
 .quiz h3 {
-    font-size: 20px;
     margin-bottom: 20px;
+    font-size: 20px;
     color: #244D4D;
 }
 .quiz__question {
+    margin-bottom: 20px;
     font-size: 16px;
     font-weight: 500;
     line-height: 1.5;
-    margin-bottom: 20px;
 }
 .quiz__answers {
     display: flex;
@@ -512,9 +531,9 @@ header .container {
     color: #FFFFFF;
 }
 .quiz__progress {
+    margin: 0 0 10px;
     font-size: 13px;
     color: #7A7A7A;
-    margin: 0 0 10px;
 }
 .quiz__answers button.correct {
     background-color: #DDEFE3;
@@ -536,43 +555,44 @@ header .container {
 .quiz__next[hidden] {
     display: none;
 }
-/* ПОДПИСКА */
+/*  ПОДПИСКА*/
 .subscribe {
-    background-color: #F4F6F6;
     padding: 70px 0;
+    background-color: #F4F6F6;
     text-align: center;
 }
 .subscribe h2 {
+    margin-bottom: 20px;
     font-size: 32px;
     line-height: 1.4;
-    margin-bottom: 20px;
 }
 .subscribe p {
+    margin-bottom: 25px;
     font-size: 14px;
     line-height: 1.6;
-    margin-bottom: 25px;
 }
 .subscribe__form {
     display: flex;
-    margin: 0 auto;
+    width: 100%;
     max-width: 450px;
-    background-color: #FFFFFF;
+    margin: 0 auto;
     padding: 8px;
+    background-color: #FFFFFF;
 }
 .subscribe__form input {
     flex: 1;
+    min-width: 0;
     padding: 12px;
     border: none;
-    outline: none;
 }
 .subscribe__form button {
     padding: 12px 25px;
 }
 /* ПОДВАЛ САЙТА */
 .footer {
+    padding: 60px 0;
     background-color: #244D4D;
     color: #FFFFFF;
-    padding: 60px 0;
 }
 .footer__columns {
     display: flex;
@@ -581,20 +601,21 @@ header .container {
     padding-bottom: 40px;
 }
 .footer__column {
-    width: 25%;
+    flex: 1;
+    min-width: 0;
 }
 .footer__column h3 {
-    font-size: 20px;
     margin-bottom: 20px;
+    font-size: 20px;
 }
 .footer__column h4 {
-    font-size: 16px;
     margin-bottom: 15px;
+    font-size: 16px;
 }
 .footer__column p {
+    margin-bottom: 20px;
     font-size: 14px;
     line-height: 1.7;
-    margin-bottom: 20px;
 }
 .footer__column ul {
     list-style: none;
@@ -627,7 +648,6 @@ header .container {
     width: 42px;
     height: 42px;
     object-fit: contain;
-    display: block;
 }
 .footer__social a:hover {
     transform: translateY(-4px) scale(1.1);
@@ -638,38 +658,37 @@ header .container {
     display: flex;
     align-items: center;
     gap: 8px;
-    background-color: #FFFFFF;
     padding: 5px 6px 5px 10px;
     border-radius: 28px;
+    background-color: #FFFFFF;
 }
 .footer__column input {
     flex: 1;
     min-width: 0;
     padding: 8px 6px;
     border: none;
-    outline: none;
-    font-size: 14px;
     background: transparent;
+    font-size: 14px;
 }
 .footer__column form button {
-    width: 36px;
-    height: 36px;
-    flex-shrink: 0;
-    border-radius: 50%;
-    padding: 0;
     display: flex;
     align-items: center;
     justify-content: center;
+    width: 36px;
+    height: 36px;
+    flex-shrink: 0;
+    padding: 0;
+    border-radius: 50%;
     font-size: 16px;
     line-height: 1;
 }
 .footer__bottom {
-    border-top: 1px solid #FFFFFF;
     padding-top: 20px;
+    border-top: 1px solid #FFFFFF;
     text-align: center;
     font-size: 13px;
 }
-/* ВСПОМОГАТЕЛЬНЫЕ КЛАССЫ И СООБЩЕНИЯ ФОРМ */
+/* ВСПОМОГАТЕЛЬНЫЕ КЛАССЫ*/
 .is-hidden {
     display: none !important;
 }
@@ -683,7 +702,7 @@ header .container {
 .footer .form-message--error {
     color: #FFB4A9;
 }
-/* ВЫЕЗЖАЮЩАЯ КОРЗИНА */
+/*КОРЗИНА */
 .cart-overlay {
     display: none;
     position: fixed;
@@ -700,11 +719,12 @@ header .container {
     right: 0;
     width: 380px;
     max-width: 100%;
-    height: 100%;
-    background-color: #FFFFFF;
-    z-index: 220;
+    height: 100vh;
+    height: 100dvh;
     display: flex;
     flex-direction: column;
+    background-color: #FFFFFF;
+    z-index: 220;
     transform: translateX(100%);
     transition: transform 0.3s ease;
     box-shadow: -3px 0 15px rgba(0, 0, 0, 0.15);
@@ -726,6 +746,7 @@ header .container {
 }
 .cart__items {
     flex: 1;
+    min-height: 0;
     overflow-y: auto;
     padding: 20px;
     display: flex;
@@ -762,6 +783,8 @@ header .container {
     background-color: #FFFFFF;
 }
 .cart__footer {
+    max-height: 50%;
+    overflow-y: auto;
     padding: 20px;
     border-top: 1px solid #E2E5E9;
     display: flex;
@@ -794,7 +817,8 @@ header .container {
 /* АДАПТАЦИЯ ДЛЯ ПЛАНШЕТОВ */
 @media (max-width: 1024px) {
     .container {
-        padding: 0 30px;
+        padding-right: 30px;
+        padding-left: 30px;
     }
     .hero__content {
         padding: 40px 30px;
@@ -837,11 +861,9 @@ header .container {
 }
 /* АДАПТАЦИЯ ДЛЯ СМАРТФОНОВ */
 @media (max-width: 767px) {
-    body {
-        overflow-x: hidden;
-    }
     .container {
-        padding: 0 20px;
+        padding-right: 20px;
+        padding-left: 20px;
     }
     .header__logo {
         font-size: 20px;
@@ -863,8 +885,7 @@ header .container {
     .review__image,
     .review__content,
     .all-furniture__img,
-    .all-furniture__categories,
-    .footer__column {
+    .all-furniture__categories {
         width: 100%;
     }
     .hero__image img,
@@ -899,7 +920,6 @@ header .container {
         padding: 25px 20px;
     }
     .companies__list ul {
-        flex-wrap: wrap;
         justify-content: center;
         gap: 20px;
         font-size: 18px;
@@ -922,7 +942,6 @@ header .container {
         height: 250px;
     }
     .all-furniture__tabs {
-        flex-wrap: wrap;
         gap: 10px;
     }
     .review__content br,
@@ -938,6 +957,10 @@ header .container {
     .footer__columns {
         gap: 35px;
     }
+    .footer__column {
+        flex: 0 0 auto;
+        width: 100%;
+    }
     .all-furniture__categories {
         gap: 12px;
     }
@@ -952,5 +975,42 @@ header .container {
     }
     .all-furniture__img img {
         height: 250px;
+    }
+}
+/*УЗКИЕ СМАРТФОНЫ*/
+@media (max-width: 400px) {
+    header .container {
+        gap: 8px;
+        padding-right: 12px;
+        padding-left: 12px;
+    }
+    .header__logo {
+        font-size: 18px;
+    }
+    .header__right {
+        gap: 6px;
+    }
+    .search input {
+        width: 78px;
+        padding: 6px;
+    }
+    .search button {
+        padding: 5px;
+    }
+    .burger {
+        width: 32px;
+    }
+    .quiz {
+        padding: 20px 15px;
+    }
+}
+/*  УМЕНЬШЕНИЕ АНИМАЦИИ*/
+@media (prefers-reduced-motion: reduce) {
+    *,
+    *::before,
+    *::after {
+        scroll-behavior: auto !important;
+        transition-duration: 0.01ms !important;
+        animation-duration: 0.01ms !important;
     }
 }

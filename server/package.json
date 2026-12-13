@@ -1,12 +1,12 @@
 {
   "name": "server",
   "version": "1.0.0",
-  "description": "Сервер для сайта DudeShape: товары и голосование из PostgreSQL",
+  "description": "Сервер для сайта DudeShape: товары и заказы из PostgreSQL",
   "main": "index.js",
   "scripts": {
     "start": "node index.js",
     "init-db": "node init-db.js",
-    "test": "echo \"Error: no test specified\" && exit 1"
+    "test": "node --check index.js && node --check db.js && node --check init-db.js"
   },
   "keywords": [],
   "author": "",

@@ -1,5 +1,5 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="ru">
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
@@ -19,7 +19,6 @@
                 <input type="text" name="search" placeholder="Поиск">
                 <button type="submit" aria-label="Найти">🔍</button>
             </form>
-
             <button type="button" class="burger" id="burgerButton" aria-label="Открыть меню">
                 <span></span>
                 <span></span>
@@ -27,7 +26,6 @@
             </button>
         </div>
     </div>
-
     <div class="nav-overlay" id="navOverlay"></div>
     <nav class="side-nav" id="sideNav" aria-label="Боковое меню">
         <div class="side-nav__header">
@@ -66,12 +64,12 @@
                 </div>
                 <div class="companies__list">
                     <ul class="cards">
-                        <li><img src="images/mastercard.png"/></li>
-                        <li><img src="images/airbnb (1).png"/></li>
-                        <li><img src="images/uber.png"/></li>
-                        <li><img src="images/paypal.png"/></li>
-                        <li><img src="images/visa.png"/></li>
-                        <li><img src="images/stripe.png"/></li>
+                        <li><img src="images/mastercard.png" alt="Mastercard"></li>
+                        <li><img src="images/airbnb (1).png" alt="Airbnb"></li>
+                        <li><img src="images/uber.png" alt="Uber"></li>
+                        <li><img src="images/paypal.png" alt="PayPal"></li>
+                        <li><img src="images/visa.png" alt="Visa"></li>
+                        <li><img src="images/stripe.png" alt="Stripe"></li>
                     </ul>
                 </div>
             </div>
@@ -136,12 +134,11 @@
                     <div class="all-furniture__img">
                         <img src="images/furniture-room.jpg" alt="Chairs"/>
                     </div>
-
     <!-- Группа 1: комнаты -->
                     <div class="all-furniture__categories" data-group="room">
                         <button type="button" data-field="room" data-value="Living room">
                             <img src="images/Living-room.png" alt="Living room">
-                            <span>Гочтиная</span>
+                            <span>Гостиная</span>
                         </button>
                         <button type="button" data-field="room" data-value="Kitchen">
                             <img src="images/Kitchen.png" alt="Kitchen">
@@ -164,7 +161,6 @@
                             <span>Холл</span>
                         </button>
                     </div>
-
     <!-- Группа 2: тип мебели (скрыта, пока не выбрана вкладка) -->
                     <div class="all-furniture__categories is-hidden" data-group="furniture_type">
                         <button type="button" data-field="furniture_type" data-value="Chairs">
@@ -212,13 +208,12 @@
         <section class="interactive" id="interactive">
             <div class="container">
                 <h2>Quiz</h2>
-                    <div class="quiz" id="quiz">
-                        <h3>Насколько хорошо вы разбираетесь в мебели?</h3>
-                        <p class="quiz__progress"></p>
-                        <p class="quiz__question"></p>
-                        <div class="quiz__answers"></div>
-                        <button type="button" class="quiz__next" hidden>Дальше</button>
-                    </div>
+                <div class="quiz" id="quiz">
+                    <h3>Насколько хорошо вы разбираетесь в мебели?</h3>
+                    <p class="quiz__progress"></p>
+                    <p class="quiz__question"></p>
+                    <div class="quiz__answers"></div>
+                    <button type="button" class="quiz__next" hidden>Дальше</button>
                 </div>
             </div>
         </section>
