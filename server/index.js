@@ -1,5 +1,6 @@
 require('dotenv').config();
 const express = require('express');
+const path = require('path');
 const cors = require('cors');
 const pool = require('./db');
 const app = express();
@@ -8,6 +9,7 @@ const PORT = process.env.PORT || 3000;
 app.disable('x-powered-by');
 app.use(cors());
 app.use(express.json());
+app.use(express.static(path.join(__dirname, '..')));
 //Проверка подключения к БД
 app.get('/api/test-db', async (req, res) => {
     try {

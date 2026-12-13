@@ -1,0 +1,10 @@
+
+{
+  "name": "dudeshape",
+  "version": "1.0.0",
+  "private": true,
+  "scripts": {
+    "build": "npm --prefix server install",
+    "start": "cd server && npm start"
+  }
+}
